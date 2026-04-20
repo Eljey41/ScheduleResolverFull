@@ -9,7 +9,7 @@ class AiScheduleAnalysis extends ChangeNotifier {
   bool _isLoading = false;
   String? _errorMessage;
 
-  final String _apiKey = 'AIzaSyCyQIcFY6as3yk7BSJn4Bqisb7HSADz3zs';
+  final String _apiKey = '';
 
   ScheduleAnalysis? get currentAnalysis => _currentAnalysis;
   bool get isLoading => _isLoading;
